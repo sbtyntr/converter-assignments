@@ -44,4 +44,4 @@ with col4:
 with col5:
     st.metric(label = "SGD (Dolar Singapura)", value = f"SG$ {sgd:,.2f}")
 
-st.page_link ("Beranda.py", label="Kembali ke Beranda", icon="🏠")
+st.page_link ("pages/Beranda.py", label="Kembali ke Beranda", icon="🏠")
