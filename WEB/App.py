@@ -32,4 +32,3 @@ suhu = st.Page("Konversi_Suhu.py", title = "Konverter Suhu", icon = "🌡️")
 
 halaman = st.navigation([beranda, uang, berat, suhu])
 halaman.run()
-
