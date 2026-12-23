@@ -25,10 +25,10 @@ unsafe_allow_html=True
 
 st.write("")
 
-beranda = st.Page("Beranda.py", title = "Beranda", icon = "🏠")
-uang = st.Page("Konversi_Mata_Uang.py", title = "Konverter Mata Uang", icon = "💰")
-berat = st.Page("Konversi_Berat.py", title = "Konverter Berat", icon = "⚖️")
-suhu = st.Page("Konversi_Suhu.py", title = "Konverter Suhu", icon = "🌡️")
+beranda = st.Page("pages/Beranda.py", title = "Beranda", icon = "🏠")
+uang = st.Page("pages/Konversi_Mata_Uang.py", title = "Konverter Mata Uang", icon = "💰")
+berat = st.Page("pages/Konversi_Berat.py", title = "Konverter Berat", icon = "⚖️")
+suhu = st.Page("pages/Konversi_Suhu.py", title = "Konverter Suhu", icon = "🌡️")
 
 halaman = st.navigation([beranda, uang, berat, suhu])
 halaman.run()
