@@ -35,4 +35,4 @@ with col2:
 with col3:
     st.metric(label = "mg (Miligram)", value = f"mg {mg:,.2f}")
 
-st.page_link ("Beranda.py", label="Kembali ke Beranda", icon="🏠")
+st.page_link ("pages/Beranda.py", label="Kembali ke Beranda", icon="🏠")
