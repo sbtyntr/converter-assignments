@@ -42,4 +42,4 @@ elif celsius <= 0:
 else:
     st.success("Air dalam Bentuk Cair 💧")
 
-st.page_link ("Beranda.py", label="Kembali ke Beranda", icon="🏠")
+st.page_link ("pages/Beranda.py", label="Kembali ke Beranda", icon="🏠")
