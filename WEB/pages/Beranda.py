@@ -67,8 +67,8 @@ st.markdown(
 col1, col2, col3 = st.columns(3)
 
 with col1:
-    st.page_link("Konversi_Mata_Uang.py", label = "Konverter Mata Uang", icon = "💰")
+    st.page_link("pages/Konversi_Mata_Uang.py", label = "Konverter Mata Uang", icon = "💰")
 with col2:
-    st.page_link("Konversi_Berat.py", label = "Konverter Berat", icon = "⚖️")
+    st.page_link("pages/Konversi_Berat.py", label = "Konverter Berat", icon = "⚖️")
 with col3:
-    st.page_link("Konversi_Suhu.py", label = "Konverter Suhu", icon = "🌡️")
+    st.page_link("pages/Konversi_Suhu.py", label = "Konverter Suhu", icon = "🌡️")
